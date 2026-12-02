@@ -1,4 +1,21 @@
-# 😷 Real-Time Face Mask Detection with YOLOv4-Tiny
+# Face Mask Detection | Custom YOLOv4-Tiny
+
+**Engineering portfolio | Custom object detection, dataset preparation and lightweight inference.**
+
+## Project at a glance
+
+```mermaid
+flowchart LR
+    A["Image or video frame"] --> B["YOLOv4-tiny detector"] --> C["Mask class and bounding box"]
+```
+
+*High-level workflow derived from the project documentation, not a runtime trace.*
+
+## Scope and validation
+
+Documented two-class computer vision project. The external dataset and compatible model weights are required; benchmark accuracy and speed are not verified. Existing implementation and setup notes are retained below. No new performance measurements are claimed.
+
+---
 
 This project demonstrates a custom-trained **YOLOv4-tiny** object detector that identifies whether individuals are wearing face masks in real time. It's optimized for lightweight performance and suitable for real-time applications on low-resource systems.
 
