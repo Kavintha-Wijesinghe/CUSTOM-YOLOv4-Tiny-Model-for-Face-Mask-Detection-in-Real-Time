@@ -2,6 +2,13 @@
 
 **Engineering portfolio | Custom object detection, dataset preparation and lightweight inference.**
 
+## Project demonstration
+
+[![Watch Face Mask Detection project demonstration](https://img.youtube.com/vi/HGOaL1mClro/hqdefault.jpg)](https://www.youtube.com/watch?v=HGOaL1mClro)
+
+**[Watch the project demonstration on YouTube](https://www.youtube.com/watch?v=HGOaL1mClro)**
+
+
 ## Project at a glance
 
 ```mermaid
@@ -20,7 +27,7 @@ Documented two-class computer vision project. The external dataset and compatibl
 This project demonstrates a custom-trained **YOLOv4-tiny** object detector that identifies whether individuals are wearing face masks in real time. It's optimized for lightweight performance and suitable for real-time applications on low-resource systems.
 
 <p>
-  <img src="https://github.com/kwijesinghe97/CUSTOM-YOLOv4-Tiny-Model-for-Face-Mask-Detection-in-Real-Time/blob/main/demo.gif?raw=true" alt="Mask Detection Demo" width="600"/>
+  <img src="./demo.gif" alt="Mask Detection Demo" width="600"/>
 </p>
 
 
@@ -68,7 +75,7 @@ You can also expand this dataset by adding your own images and labels. More sour
 - 📔 [Google Colab Notebook](https://drive.google.com/file/d/1mhg7imcCQNVfmQsyU3H060uN9CWXJ-OH/view?usp=sharing)  
 
 <p align="center">
-  <img src="https://github.com/kwijesinghe97/CUSTOM-YOLOv4-Tiny-Model-for-Face-Mask-Detection-in-Real-Time/blob/main/demo2.gif?raw=true" alt="Mask Detection Demo" width="250" />
+  <img src="./demo2.gif" alt="Mask Detection Demo" width="250" />
 </p>
 
 ---
